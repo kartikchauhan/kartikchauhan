@@ -1,5 +1,5 @@
 <h3>Kartik Chauhan</h3>
-<b>Associate Lead Engineer @ <a href="https://www.dltlabs.com/" target="_blank">DLTLabs</a></b>
+<b>Software Engineer @ <a href="https://www.ibm.com/" target="_blank">IBM</a></b>
 <br><br>
 <div>
     <span data-bs-toggle="tooltip" data-placement="left" title="Stackoverflow">
